@@ -52,3 +52,8 @@ Task: Add AR badge + CGTrader buy button to **21 product cards** in a B2B landin
 pip install beautifulsoup4
 git clone https://github.com/tanphan1105/static-dom-surgeon.git
 ```
+
+## 💖 Support Open Research
+If this tool saved you from AI-hallucinated DOM destruction, consider buying me a coffee. It fuels the continuous development of these B2B engineering tools!
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/phantrongtan)
